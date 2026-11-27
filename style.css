@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 65px;
+  background: #111b2e;
+  border-bottom: 1px solid #263449;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+.logo span {
+  color: white;
+}
+
+.status {
+  color: #4ade80;
+  font-size: 12px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.welcome {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.globe {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+#browserForm {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  background: #18243a;
+  border: 1px solid #33445e;
+  border-radius: 14px;
+}
+
+#address {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+}
+
+#address::placeholder {
+  color: #8291a8;
+}
+
+button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 0 24px;
+  border-radius: 9px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3b82f6;
+}
+
+.shortcuts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.shortcuts a {
+  text-decoration: none;
+  color: #bfdbfe;
+  background: #18243a;
+  border: 1px solid #33445e;
+  padding: 13px 22px;
+  border-radius: 10px;
+}
+
+.shortcuts a:hover {
+  background: #263b5c;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 29px;
+  }
+
+  #browserForm {
+    flex-direction: column;
+  }
+
+  button {
+    padding: 14px;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+}
