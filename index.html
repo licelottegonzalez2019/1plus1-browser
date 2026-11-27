@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>1+1 Browser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">1+1 <span>Browser</span></div>
+    <div class="status">● Conectado</div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div class="globe">🌐</div>
+      <h1>Bienvenido a 1+1</h1>
+      <p>Tu espacio para navegar por Internet.</p>
+
+      <form id="browserForm">
+        <input
+          id="address"
+          type="text"
+          placeholder="Buscar o introducir una dirección web..."
+          autocomplete="url"
+          required
+        >
+        <button type="submit">Ir →</button>
+      </form>
+
+      <div class="shortcuts">
+        <a href="https://chatgpt.com">ChatGPT</a>
+        <a href="https://www.google.com">Google</a>
+        <a href="https://www.wikipedia.org">Wikipedia</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>1+1 Browser · Navegación web</footer>
+  <script src="script.js"></script>
+</body>
+</html>
